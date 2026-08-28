@@ -1,3 +1,5 @@
+
+
 ## Alfred workflow的二维码插件
 
 支持扫码识别，二维码生成
@@ -5,6 +7,8 @@
 ## 安装
 
 下载 [qrcode.alfredworkflow](https://raw.githubusercontent.com/feng409/Alfred-Workflow-qrcode/master/qrcode.alfredworkflow) 文件
+
+从源码运行时，请先执行 `composer install`。
 
 ## 使用
 
